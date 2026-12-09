@@ -22,4 +22,8 @@ yarn-debug.log*
 yarn-error.log*
 
 .env.*.local
-config.bat
+
+.env
+.env.local
+.env.production
+.env.development
